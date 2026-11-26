@@ -1,0 +1,1 @@
+This is the project my team and I made for the Telkom University x Hacknusa Hackathon. We developed a short cybersecurity education game using the Godot engine and the GDScript language. Most of the game assets, like the character and background, are made from scratch using Aseprite
